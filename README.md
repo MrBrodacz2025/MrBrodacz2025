@@ -51,12 +51,12 @@ value.
   `ctest`; a platform seam in `src/platform/` is already preparing a Windows port.
 - 1026 `qsTr()` call sites, complete EN + PL catalogs.
 
-#### [EnderGate](https://github.com/MrBrodacz2025/Minecraft-Launcher)
+#### [EnderGate](https://github.com/MrBrodacz2025/EnderGate)
 **Unofficial Minecraft Java Edition launcher — Electron 40, TypeScript, React 18, Tailwind.**
 
 ![license](https://img.shields.io/badge/license-GPL--3.0--only-blue)
-![release](https://img.shields.io/github/v/release/MrBrodacz2025/Minecraft-Launcher?label=release)
-![stars](https://img.shields.io/github/stars/MrBrodacz2025/Minecraft-Launcher?label=stars)
+![release](https://img.shields.io/github/v/release/MrBrodacz2025/EnderGate?label=release)
+![stars](https://img.shields.io/github/stars/MrBrodacz2025/EnderGate?label=stars)
 
 - Minecraft **1.17.2 and up**, automatic **Fabric / Forge / NeoForge** detection.
 - **CurseForge and Modrinth** browsing, search and one-click modpack install with hash verification, plus
@@ -131,7 +131,7 @@ podstawiać wiarygodnie wyglądającą liczbę.
   `ctest`; warstwa `src/platform/` przygotowuje przeniesienie na Windows.
 - 1026 wywołań `qsTr()`, kompletne katalogi PL i EN.
 
-#### [EnderGate](https://github.com/MrBrodacz2025/Minecraft-Launcher)
+#### [EnderGate](https://github.com/MrBrodacz2025/EnderGate)
 **Nieoficjalny launcher Minecraft Java Edition — Electron 40, TypeScript, React 18, Tailwind.**
 
 - Minecraft od **1.17.2**, automatyczna detekcja **Fabric / Forge / NeoForge**.
