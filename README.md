@@ -97,8 +97,6 @@ value.
 
 ### 🌐 Elsewhere
 
-[**mrbrodacz.com.pl**](https://mrbrodacz.com.pl) — MrBrodacz Team portal: free Minecraft server hosting with a
-panel, Minecraft tools and my own browser games ·
 [About me](https://mrbrodacz.com.pl/bio) ·
 [YouTube](https://www.youtube.com/@Mr_Brodacz)
 
@@ -173,8 +171,6 @@ podstawiać wiarygodnie wyglądającą liczbę.
 
 ### 🌐 Znajdziesz mnie
 
-[**mrbrodacz.com.pl**](https://mrbrodacz.com.pl) — portal MrBrodacz Team: darmowy hosting serwerów Minecraft
-z panelem, narzędzia Minecraft i moje własne gry przeglądarkowe ·
 [O mnie](https://mrbrodacz.com.pl/bio) ·
 [YouTube](https://www.youtube.com/@Mr_Brodacz)
 
